@@ -10,11 +10,12 @@ s="n"
 
 red='\033[31m'
 blue='\033[34m'
-reset='\033[0m'
 green='\033[35m'
 orange='\033[33m'
 purple='\033[32m'
+reset='\033[0m'
 
+board=[]
 xarr=deque()
 oarr=deque()
 win = [
@@ -27,6 +28,11 @@ win = [
     [1,4,7],
     [2,5,8]
 ]
+def win():
+    for x in win:
+        if (board[x[0]]==board[x[1]]==board[x[2]]):
+            return True
+    return False 
 
 
 theboard={0:' ', 1:' ', 2:' ',
@@ -47,13 +53,21 @@ def printboard(board):
     print()
 
 
-
 def startgame():
     print('please ignore the grammar like your x does')
     print('do you want boards with number or only the board')
     print('type n for number board')
     print('type anything else gap board')
 
+
+"""
+- can we have better algo rather than brute force to solve this 
+- may be without creating xarr oarr , we should create the xarrwin 
+ and oarrwin where  vector<pair<int,string>> win at  T|F such 
+ that the cost of searching is reduced and we can use the another 
+ for loop to check the all true arr and given winner
+- may be the cost reduced from O(n*m*k)->O(n*m)
+"""
 def check(arr):
     found =False
     for rows in win:
@@ -69,13 +83,13 @@ def check(arr):
             if found==False:
                 break
 
-
 def add(arr,pos,xoarr,xo,s):
     while pos in xoarr or pos in  arr:
         print(reset)
         print('---- already occupied---')
         print(blue)
         pos=int(input())
+    board.append(pos)
     poparray(arr,xoarr)
     arr.append(pos)
     theNboard[pos]=blue+xo+orange
@@ -90,6 +104,7 @@ def poparray(arr,xoarr):
         theNboard[arr[0]]=str(arr[0])
         theboard[arr[0]]=str(arr[0])
         arr.popleft()
+    board.remove(board.index(arr[0]))
 
 
 def process(arr,xo,ox):
@@ -142,5 +157,5 @@ it will not verify the number of pos its your authority while playing to give th
 only things is the pos <9 in process of while loop
 because we human who write code
 input=sys.stdin.readline() cause an error to me 
-whlile doing the s=str(input()) i still cnat understand that thats teh logic of s is poor in this code
+while doing the s=str(input()) i still cnat understand that thats teh logic of s is poor in this code
 """

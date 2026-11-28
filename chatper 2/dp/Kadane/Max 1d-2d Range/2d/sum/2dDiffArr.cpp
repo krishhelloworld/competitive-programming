@@ -2,7 +2,6 @@
 using namespace std;
 
 void DiffArr() {
-
     vector<vector<long long>> a(n + 1, vector<long long>(m + 1));
     vector<vector<long long>> diff(n + 2, vector<long long>(m + 2));
 
@@ -15,11 +14,7 @@ void DiffArr() {
 
     for (int i = 1; i <= n; i++) {
         for (int j = 1; j <= m; j++) {
-
-            diff[i][j] += diff[i - 1][j]
-                          + diff[i][j - 1]
-                          - diff[i - 1][j - 1];
-
+            diff[i][j] += diff[i - 1][j] + diff[i][j - 1] - diff[i - 1][j - 1];
             a[i][j] += diff[i][j];
         }
     }

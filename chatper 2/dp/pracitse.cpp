@@ -7,51 +7,51 @@ using ll = long long;
 #define YELLOW "\033[33m"
 
 void solve_case() {
-  int n;
-  cin >> n;
-  ll f[n + 1][8];
-  const ll inf = 1e18;
-  for (int e = 0; e <= n; e++) {
-    for (int d = 0; d < 8; d++) {
-      f[e][d] = inf;
+    int n;
+    cin >> n;
+    ll f[n + 1][8];
+    const ll inf = 1e18;
+    for (int e = 0; e <= n; e++) {
+        for (int d = 0; d < 8; d++) {
+            f[e][d] = inf;
+        }
     }
-  }
-  for (int i = 0; i <= n; i++) {
-    f[i][0] = 0;
-  }
-  f[0][0] = 0;
-  for (int i = 0; i < n; i++) {
-    int cost;
-    cin >> cost;
-    string s;
-    cin >> s;
-    int string_mask = 0;
-    cout << cost << s << endl;
-    for (char c : s) {
-      int pos = 'C' - c;
-      string_mask += (1 << pos);
-      cout << string_mask << " " << pos << endl;
+    for (int i = 0; i <= n; i++) {
+        f[i][0] = 0;
     }
-    for (int mask = 0; mask < 8; mask++) {
-      cout << i + 1 << "----" << endl;
-      cout << " mask  -> " << mask << "mask |string_mask -> "
-           << (mask | string_mask) << "   ";
-      cout << "f[" << i + 1 << "][" << (mask | string_mask) << "]" << "  | ";
-      cout << "f[" << i << "][" << (mask) << "]" << f[i][mask] + cost << " "
-           << endl;
+    f[0][0] = 0;
+    for (int i = 0; i < n; i++) {
+        int cost;
+        cin >> cost;
+        string s;
+        cin >> s;
+        int string_mask = 0;
+        cout << cost << s << endl;
+        for (char c : s) {
+            int pos = 'C' - c;
+            string_mask += (1 << pos);
+            cout << string_mask << " " << pos << endl;
+        }
+        for (int mask = 0; mask < 8; mask++) {
+            cout << i + 1 << "----" << endl;
+            cout << " mask  -> " << mask << "mask |string_mask -> "
+                 << (mask | string_mask) << "   ";
+            cout << "f[" << i + 1 << "][" << (mask | string_mask) << "]" << "  | ";
+            cout << "f[" << i << "][" << (mask) << "]" << f[i][mask] + cost << " "
+                 << endl;
+        }
     }
-  }
 }
 
 int main() {
 
-  ios::sync_with_stdio(false);
-  cin.tie(nullptr);
-  int t;
-  cin >> t;
-  while (t--) {
-    solve_case();
-  }
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t;
+    cin >> t;
+    while (t--) {
+        solve_case();
+    }
 }
 
 // #include <bits/stdc++.h>

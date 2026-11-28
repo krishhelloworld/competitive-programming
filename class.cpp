@@ -1,25 +1,26 @@
 #include<iostream>
 #include<memory>
-class formula{
-    private:
+
+class formula {
+private:
     std::string m_name;
-    public:
-    student () :  m_name("Unknown"){
+public:
+    student() :  m_name("Unknown") {
         std::cout << m_name;
     }
-    student (const std::string& name): m_name(){
-        
-    } 
-    const std::string& GetName() const{
+    student(const std::string& name): m_name() {
+
+    }
+    const std::string &GetName() const {
         return m_name;
     }
 };
 
-int main(){
+int main() {
     student shyam ;
-    student ("shyam gupta");
-    std::cout<<shyam.GetName()<<std::endl;
-    std::cout<<"helo"<<std::endl;
+    student("shyam gupta");
+    std::cout << shyam.GetName() << std::endl;
+    std::cout << "helo" << std::endl;
 }
 class Example {
 private:

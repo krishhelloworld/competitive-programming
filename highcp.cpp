@@ -7,7 +7,7 @@ using namespace std;
 
 // ---------- Type Aliases ----------
 using ll = long long;
-using pii = pair<int,int>;
+using pii = pair<int, int>;
 using vi = vector<int>;
 using vll = vector<ll>;
 
@@ -23,8 +23,8 @@ const int MOD = 1e9+7;
 #endif
 
 // ---------- Stream operators ----------
-template <class A, class B> ostream& operator<<(ostream& os, const pair<A, B>& p){ return os << '(' << p.first << ", " << p.second << ')'; }
-    template <class T> ostream& operator<<(ostream& os, const vector<T>& v){ os << '{'; for(auto &x:v) os << x << ','; return os << '}'; }
+template <class A, class B> ostream &operator<<(ostream& os, const pair<A, B> &p) { return os << '(' << p.first << ", " << p.second << ')'; }
+template <class T> ostream &operator<<(ostream& os, const vector<T> &v) { os << '{'; for (auto &x : v) os << x << ','; return os << '}'; }
 
 // ---------- Lambda Recursion Helper ----------
 struct Y {
@@ -52,27 +52,27 @@ struct custom_hash {
         return splitmix64(x + FIXED_RANDOM);
     }
 };
-template<class K,class V> using umap = unordered_map<K,V,custom_hash>;
+template<class K, class V> using umap = unordered_map<K, V, custom_hash>;
 
 // ---------- Utility Functions ----------
-template<class T> bool chmax(T& a, const T& b){ return (a<b ? a=b,1:0); }
-template<class T> bool chmin(T& a, const T& b){ return (b<a ? a=b,1:0); }
+template<class T> bool chmax(T& a, const T& b) { return (a < b ? a = b, 1 : 0); }
+template<class T> bool chmin(T& a, const T& b) { return (b < a ? a = b, 1 : 0); }
 
 // ---------- Loop Macros ----------
 #define rep(i,n) for(int i=0; i<(n); ++i)
 #define all(x) begin(x), end(x)
 
-void solve_Case(){
-int t ;
-cin>>t;
-string s="lv";
-vector<string>arr(t);
-for(auto &A :: arr){
-cin>> A;
-}
-for (int i = 0; i < n; i++) {
-    
-}
+void solve_Case() {
+    int t ;
+    cin >> t;
+    string s = "lv";
+    vector<string>arr(t);
+    for (auto & A :: arr) {
+        cin >> A;
+    }
+    for (int i = 0; i < n; i++) {
+
+    }
 
 
 
@@ -81,9 +81,9 @@ for (int i = 0; i < n; i++) {
 // ---------- Example Usage ----------
 int main() {
     fast;
-    int n; 
-    cin>>n;
-    while(n--){
+    int n;
+    cin >> n;
+    while (n--) {
         solve_Case();
     }
 
@@ -107,4 +107,4 @@ int main() {
 
     return 0;
 }
-    
+
