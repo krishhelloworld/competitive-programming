@@ -323,10 +323,11 @@ int main() {
 
 ---
 ## ALPHA -BETA pruning-;
-![](assets/2026-11-29-05-58-58.png)
+- 
 
 # PYQ- 
 
-![PYQ ON PROBLEM SOLVING AND SEARCHING](assets/pyq1.png){width=70 }
+- ![PYQ ON PROBLEM SOLVING AND SEARCHING](assets/pyq1.png){width=70 }
+- ![PYQ ON CSP AND CRYPTOGRAPHIC PROBLEMS](assets/csp_cryptographic.png)
 
 

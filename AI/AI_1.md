@@ -111,7 +111,6 @@ Deep-Reinforcement ->Learning complex actions using neural networks
 # PYQ-;
 - ![question pattern 1](assets/pyq_AI1.png){width=80}
 -  ![quetsion pattern 2](assets/question%20_practise_2.png){width=80}
-- 
 
 
 
