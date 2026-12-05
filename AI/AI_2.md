@@ -329,5 +329,6 @@ int main() {
 
 - ![PYQ ON PROBLEM SOLVING AND SEARCHING](assets/pyq1.png){width=70 }
 - ![PYQ ON CSP AND CRYPTOGRAPHIC PROBLEMS](assets/csp_cryptographic.png)
+- ![alpha beta questions ](assets/alpha_beta_pyq.png){width=87}
 
 
