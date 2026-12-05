@@ -4,24 +4,28 @@
 x is greater than y
 for any integer ,there is a greater number x-> show some nature, y-> show every nature
 **a)** this case is telling of every x there is some y -> in our case it tells for `every x (integer) there is some greater y(integer).`
+
 $$
 \forall x \, \exists y \, G(x,y)
 $$
                                                                       NOTE:{true}
 
 **b)** some y(integer) that is smaller than every x(integer) 
+
 $$
 \exists y \, \forall x \, G(x,y)
 $$
                                                                       NOTE:{false}
 
 **c)** for every y(integer) there is some smaller x 
+
 $$
 \forall y \, \exists x \, G(x,y)
 $$
                                                                       NOTE:{true}closer answer
 
 **d)** some x(integer) that is greater than every y(integer) 
+
 $$
 \exists x \, \forall y \, G(x,y)
 $$
