@@ -1,5 +1,5 @@
 # UNIT 3: Logical Statements-;
-- ADVANATAGES AND DISADVANTAGES ARE NOT WRITTEN LEARN BY YOURSELF FROM THE PDF
+- Need of __, ADVANATAGES AND DISADVANTAGES ARE NOT WRITTEN LEARN BY YOURSELF FROM THE PDF
 ## PROPOSITION LOGIC-;(9)
 
 ### definition -;`(characaterics and disadvantages)`
@@ -193,4 +193,110 @@ new Conclusion
 
 ## KNOWLEDGE BASED AGENTS-;
 
-- 
+- Environment Database + Logical reasoning.
+
+### Components of kba -; 
+
+```java
+                         ┌──────────────────────────┐
+                         │       Environment        │
+                         └────────────┬─────────────┘
+                         ┌──────────────────────────┐
+                         │    3    Sensors          │──── Percepts / Input
+                         └────────────┬─────────────┘
+    │    ┌──────────────────────────────────────────────────────┐
+    │    │               ┌──────────────────────────┐           │ 
+    └─────────►          │    1 Knowledge Base      │──── Facts and Rules 
+                            TELL(KB, Bird(Sparrow))
+                         └────────────┬─────────────┘
+         │               ┌──────────────────────────┐           │
+         │               │   2 Inference Engine     │──── Logical Reasoning
+         │               └────────────┬─────────────┘           │
+         │               ┌──────────────────────────┐           │
+         │               │     Action Selection     │           │
+         │               │  ASK(KB, Bird(Sparrow))  │           │  
+         │               └────────────┬─────────────┘           │
+         └────────────────────────────┼─────────────────────────┘
+                         ┌──────────────────────────┐
+                         │   4    Actuators         │──── Perform Action
+                         └────────────┬─────────────┘
+                         ┌──────────────────────────┐
+                         │    Environment Changes   │
+                         └────────────┬─────────────┘
+                                      ▼
+                           The cycle repeats as
+                           new percepts arrive
+```
+### Working process-; (above)
+### Operation Process-; (Tell ,ask)
+
+## Wampus World Env-;
+- ![checkout about wampus](https://chatgpt.com/s/t_6b1b0e64b04c81919f1b73b9aaaae42f)
+
+##  PROLOG-;(Programming In Logic)
+
+-  Developed (1972)->Alain
+-  Its most popular language for knowledge representation and logical reasoning.
+-  Uses KBA and FOL.
+
+### Features of PROLOG-;
+
+- Backtracking is automatic.
+- Supports automatic reasoning.
+- Uses pattern matching and unification.
+
+### Basic Componenet of ProLog-;
+
+#OPTIM:1)**Facts**-;
+- male(Ram) -> Ram is male 
+
+#OPTIM:2)**Rules**-;
+- Mortal(X) :- Human(X), -> If X is human then X is mortal.
+- Grandfather(X,Y) :- Parent(X,Z),Parent(Z,Y) -> If X is grandparent of Y, then X is parent of Z and Z is the parent of Y
+
+#OPTIM:3)**Queries**-;
+- ? - male(ram) -> OUTPUT :YES
+- ? - female(ram)-> OUTPUT: NO
+
+###  Important Concepts in Prolog
+#### 1. Unification
+-   process of matching two terms.
+#WARN:  ** Example:** • likes(ram,mango).
+#FIX :  ** Query:** • ?- likes(ram,X).
+#OPTIM: ** Output:** • `X = mango`
+
+#### 2. Backtracking
+-  If one solution fails, Prolog automatically searches for another.
+#WARN:  ** Example:** • likes(ram,mango).
+#FIX :  ** Query:** • ?- likes(ram,X).
+#OPTIM: ** Output:** • X = mango  On asking for another solution (;): • `X = apple`
+
+#### 3. Recursion
+-  A rule can call itself.
+#WARN:  ** Example:** • ancestor(X,Y) :- parent(X,Y).
+• ancestor(X,Y) :- • parent(X,Z), • ancestor(Z,Y).
+ This rule finds all ancestors.
+
+## FORWARD CHAINING-;
+- use environement related data-stored to inference the facts and rules and generate new conclusions from it , until reached the goal.
+- ![example of backward and forward chaining](assets/ex_forward_and_backward.png){width=60}
+
+
+## BACKWARAD CHAINING-;
+- Working Process
+    - Step 1 -> Start with the goal.
+    - Step 2 -> Find a rule that can produce the goal.
+    - Step 3 -> Check whether the rule's conditions are true.
+    - Step 4 -> If not, treat those conditions as new goals.
+    - Step 5 -> Continue until all required facts are found or the goal cannot be proved
+
+### Difference Between Forward Chaining and Backward Chaining
+
+| Basis | Forward Chaining | Backward Chaining |
+| --- | --- | --- |
+| 1. Approach | Data-driven approach | Goal-driven approach |
+| 2. Starting Point | Starts with known facts | Starts with a goal |
+| 3. Direction | Facts → Conclusion | Goal → Required Facts |
+| 4. Working | Applies rules to generate new facts | Finds rules that can prove the goal |
+| 5. Efficiency | Useful when multiple conclusions are possible | Useful when a specific goal is given |
+| 6. Applications | Monitoring systems, production systems | Prolog, theorem proving, question answering |
