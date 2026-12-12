@@ -2,16 +2,16 @@
 - Advnatages and Disadvantages i have not done prepare by your own .
 
 
-## Definition -;
+## 1) Definition -;
 
 >`HUMANIZATION`-;
 -> creating machine/program that can ***learn,act ,think*** and work like human(Better
 decesion making)
 
--> perform tasks like ***understanding language, thinking,problem solving strategies ,perception ,human reasoning,learning*** (calculate the future paths)
+-> perform tasks like **understanding language, thinking,problem solving strategies ,perception ,human reasoning,learning** (calculate the future paths)( lp²utr )
 
--> create ***automation***
--> build ***agents*** to work in environment
+-> create **automation**
+-> build **agents** to work in environment
 
 >`EXAMPLES`-;
 -> speech ,pattern Recoginition,solving,etc
@@ -47,6 +47,11 @@ Deep-Reinforcement ->Learning complex actions using neural networks
 
 ### :FIX:Role Of Ai Agents-; 
 1) Highly optimized (memory complexity should be high)
+- Autonomy
+- Sensor Capablity
+- Actuator
+- Goal Oriented 
+- Rationality
 2) High Performance (faster output)
 3) Rational Result (no baiseness in result)
 
@@ -73,11 +78,11 @@ Deep-Reinforcement ->Learning complex actions using neural networks
 |![perception and action](assets/perc_action_diagram.png){width=60}
 
 ---
-## ![branches of AI](assets/branches_of_ai.png){width=80}
+## 2) ![branches of AI](assets/branches_of_ai.png){width=80}
 
-## HISTORY OF AI -;
+## 3) HISTORY OF AI -;
 
-## ROLE OF AI IN NLP-;
+## 4) ROLE OF AI IN NLP-;
 
 - understand,interpet and respond to human language -> NLP
 - entire sentence -> predicts the most logical next word 
@@ -91,97 +96,167 @@ Deep-Reinforcement ->Learning complex actions using neural networks
 -  Sentiment Analys----> twitter(negativity) ,insta alogrithm
 -  Machine Translation -> google translator ,
 
-## TYPES OF AGENTS-;
+## 6) TYPES OF AGENTS-;
 
-### Simple Reflex Agents-;
+### Simple Reflex Agents-;(2)
 
-- Works like if 0else statements .
+- it FOCUS on current perceptron
+> Works like if else statements .
 - Dont have past history
 
 #### Working  -;
 
 ```java
-┌────────────────────────────── AGENT ──────────────────────────────┐
+          ┌──────────────────────────────────────┐
+          │        1)  ENVIRONMENT               │
+          │                                      │
+          │ Receives actions performed by the    │
+          │ agent and changes accordingly.       │
+          │                                      │
+          │ Provides new percepts through        │
+          │ sensors. The process repeats         │
+          │ continuously.                        │
+          └──────────┬────────────↑──────────────┘
+           2) Percepts            │5)Actions
+                     ↓            │
+                     │       4) ACTUATORS
+                     │            ↑
+┌────────────────────┴────────────┴─────────────────────────────────┐
+│                              AGENT                                │
 │                                                                   │
-│                         SENSORS                                   │
+│                      3) SENSORS                                   │
 │                            ↓                                      │
 │              ┌─────────────────────────────┐                      │
 │              │ WHAT THE WORLD IS LIKE NOW  │                      │
 │              │                             │                      │
-│              │ Receives current percepts   │                      │
+│              │ Receives current `PERCEPTS` │                      │
 │              │ from the environment.       │                      │
-│              │ Does not use past           │                      │
+│              │ Does not use `PAST`         │                      │
 │              │ observations or experiences.│                      │
 │              └──────────────┬──────────────┘                      │
 │                             ↓                                     │
-│  ┌────────────────────┐  ┌─────────────────────────────┐           │
-│  │ CONDITION–ACTION   │→ │ WHAT ACTION SHOULD I DO NOW?│           │
-│  │ RULES              │  │                             │           │
-│  │                    │  │ Matches the current percept │           │
-│  │ Predefined IF–THEN │  │ with predefined rules and   │           │
-│  │ rules to select    │  │ selects the appropriate     │           │
-│  │ an action.         │  │ action.                     │           │
-│  └────────────────────┘  └──────────────┬──────────────┘           │
-│                                         ↓                          │
-│                                    ACTUATORS                       │
-│                                         │                          │
-└─────────────────────────────────────────┼──────────────────────────┘
-                                          │ Actions
-                                          ↓
-                 ┌─────────────────────────────────────┐
-                 │            ENVIRONMENT              │
-                 │                                     │
-                 │ Receives actions performed by the  │
-                 │ agent and changes accordingly.     │
-                 │                                     │
-                 │ Provides new percepts through      │
-                 │ sensors. The process repeats      │
-                 │ continuously.                      │
-                 └──────────────────┬──────────────────┘
-                                    │
-                                    └──── Percepts ────→ SENSORS
+│  ┌────────────────────┐  ┌─────────────────────────────┐          │
+│  │ CONDITION–ACTION   │→ │ WHAT ACTION SHOULD I DO NOW?│          │
+│  │ RULES              │  │                             │          │
+│  │ Predefined IF–THEN │  │ Matches current percept     │          │
+│  │ rules to select    │  │ with predefined rules and   │          │
+│  │ an action.         │  │ selects an appropriate      │          │
+│  │                    │  │ action.                     │          │
+│  └────────────────────┘  └─────────────────────────────┘          │
+│                                                                   │
+└───────────────────────────────────────────────────────────────────┘
 ```
 #### Examples-;
-
+- Door Automatic
+- Thermostat
 ---
-### Simple Reflex Agents-;
+### Model based Reflex Agent-;(3)
+
+- This can use past experience and can generate new conclusions  ||[Inference ](AI_3i.md#L161)||
+- Inference(Abductive, Inductive,Dedcutive) + Froward chaining.||[I nference ](AI_3i.md#L281)||
+> it FOCUS State,track the pervious state action , predicts how the environment changes
+#### Working  -;
+
+```java
+┌──────────────────────────────────────┐
+│          1) ENVIRONMENT              │
+└──────────┬────────────↑──────────────┘
+ 2) Percepts            │ 5) Actions
+           ↓            │
+           │       4) ACTUATORS
+           │            ↑
+┌───────────────────────┴───────────────────────────────────────────┐
+│                      AGENT                                        │
+│                                                                   │
+│                      3) SENSORS                                   │
+│                            ↓                                      │
+│  ┌───────────────────┐  - - - - - - - - - - - -                   │
+│  │   i) STATE        │                                            │
+│  │                   │  ┌─────────────────────────────┐           │
+│  │ Stores previous   │→ │ WHAT THE WORLD IS LIKE NOW  │           │
+│  │ observations and  │  │                             │           │
+│  │ current state.    │  │ Combines current percepts   │           │
+│  └───────────────────┘  │ with internal memory to     │           │
+│        ii)              │ understand the situation.   │           │
+│  ┌───────────────────┐  └──────────────┬──────────────┘           │
+│  │PREDICT DIFF RESULT│→                │                          │
+│  │                   │                 │                          │
+│  │ Predicts how the  │                 │                          │
+│  │ environment       │                 │                          │
+│  │ changes over time.│                 │                          │
+│  └───────────────────┘                 │                          │
+│        iii)                            │                          │
+│  ┌───────────────────┐                 │                          │
+│  │ WHAT MY ACTIONS   │                 │                          │
+│  │ DO IN FUTURE      │                 │                          │
+│  │ Tracks the effects│                 │                          │
+│  │ of previous       │                 │                          │
+│  │ actions.          │                 │                          │
+│  └───────────────────┘                 │                          │
+│                                        ↓                          │
+│  ┌────────────────────┐  ┌──────────────────────────────┐         │
+│  │ CONDITION–ACTION   │→ │ WHAT ACTION SHOULD I DO NOW? │         │
+│  │ RULES              │  │                              │         │
+│  └────────────────────┘  └──────────────┬───────────────┘         │
+│                                         ↓                         │
+│                                     ACTUATORS                     │
+│                                                                   │
+└───────────────────────────────────────────────────────────────────┘
+```
+#### Examples-;
+- Robot Vacuum cleaner[which room i cleaned, when i cleaned this room before]
+- Video game NPC
+---
+### Goals Based Agents-;(3)
+
+:FIX:`goals`-> desired state where the model wants to reach .
+- it FOCUS on reaching the goal state. goals tell which multiple possible action to select .
+> use Searching and planning algorithm .to reach the goal
+- cant compare two good paths , cant give priority to multiple things 
 
 #### Working  -;
 
-#### Examples-;
----
+- ![working of goal based agents](assets/goal_based_agents.png)
 
-### Simple Reflex Agents-;
+#### Examples-;
+- Path Routing problems
+- 8 puzzle problems
+- Chess playing [checkout the full exmpales](AI_2.md#L12)
+---
+### Utilty Based Agents-;
+
+> its add weight to each of the category to select the best and efficient output
+- because of this it can compare two different good path .
+- it FOCUS on Utility 
 
 #### Working  -;
+- ![Working of Utility based agents ](assets/utility_based_agent.png){width=70}
 
 #### Examples-;
+- Google maps
+
 ---
-
-### Simple Reflex Agents-;
-
-#### Working  -;
-
-#### Examples-;
----
-
-### Simple Reflex Agents-;
-
-#### Working  -;
-
-#### Examples-;
-
-## learning Agent-;
+### learning Based Agent-;
+> performance, critic,learning element,problem geneartor.
 - performance element -> caluculat the confidence score of the model
 - critic -> take the feed back 
 - learning element -> re evalutate the model change the weights 
-- problem generator
+- problem generator -> Suggests exploratory actions to gain new experiences.`(if the ai doesnt know whether this will conclude to a good point or bad it suggest to look overthere also (like nvim bugs it try to go through the other way also like may be init.lua contains some other keys that is bugging the other shortcut keys)`
 
+#### WORKING -;
+
+- ![Working of learning agents](assets/leanring_agent.png){width=60}
+
+#### Examples -;
+- ChatGpt
+- MidJourney
+- CommaAI 
 ---
-## PROBLEM SOLVING IN AI-;
+
+## 7) PROBLEM SOLVING IN AI-;
 
 > **EXAMPLE PATH FINDING PROBLEMS-;**
- -   ![](assets/state_space.png){width=60}
+- ![Path finding workflow](assets/state_space.png){width=60}
 ||WARN:|| **`DEFINING THE PROBLEM`**
 <!-- 1). Defining the problem (inital state ,goal state, action) -->(O)
 <!-- 2) Searching for solution path  -->(D,C)->(Informed, uninformed)

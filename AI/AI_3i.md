@@ -1,12 +1,39 @@
-# UNIT 3: Logical Statements-;
+
+██╗   ██╗███╗   ██╗██╗████████╗    ██████╗ 
+██║   ██║████╗  ██║██║╚══██╔══╝   ╚════██╗
+██║   ██║██╔██╗ ██║██║   ██║        █████╔╝
+██║   ██║██║╚██╗██║██║   ██║        ╚═══██╗
+╚██████╔╝██║ ╚████║██║   ██║       ██████╔╝
+ ╚═════╝ ╚═╝  ╚═══╝╚═╝   ╚═╝       ╚═════╝
+
+██╗       ██████╗  ██████╗ ██╗ ██████╗ █████╗ ██╗     
+██║     ╗██╔═══██ ██╔════╝ ██║██╔════╝██╔══██╗██║     
+██║     ║██║   ██ ██║  ███╗██║██║     ███████║██║     
+██║     ║██║   ██ ██║   ██║██║██║     ██╔══██║██║     
+███████╗╝╚██████╔ ╚██████╔╝██║╚██████╗██║  ██║███████╗
+╚══════╝  ╚═════╝  ╚═════╝ ╚═╝ ╚═════╝╚═╝  ╚═╝╚══════╝
+
+███████╗████████╗ █████╗ ████████╗███████╗███╗   ███╗███████╗███╗   ██╗████████╗███████╗
+██╔════╝╚══██╔══╝██╔══██╗╚══██╔══╝██╔════╝████╗ ████║██╔════╝████╗  ██║╚══██╔══╝██╔════╝
+███████╗   ██║   ███████║   ██║   █████╗  ██╔████╔██║█████╗  ██╔██╗ ██║   ██║   ███████╗
+╚════██║   ██║   ██╔══██║   ██║   ██╔══╝  ██║╚██╔╝██║██╔══╝  ██║╚██╗██║   ██║   ╚════██║
+███████║   ██║   ██║  ██║   ██║   ███████╗██║ ╚═╝ ██║███████╗██║ ╚████║   ██║   ███████║
+╚══════╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝   ╚═╝   ╚══════╝
+
 - Need of __, ADVANATAGES AND DISADVANTAGES ARE NOT WRITTEN LEARN BY YOURSELF FROM THE PDF
+---
+
+
 ## PROPOSITION LOGIC-;(9)
 
 ### definition -;`(characaterics and disadvantages)`
-- this deals with simples form of ai -> comes with `statement` which have `true or false` type of indentity .
-- this is used to give `logical and reasoning answer .`
-- it have `definitive truth value`(either be truth or false value)
-- cannot represent the relation between the objects.
+
+- Represents knowledge with statements.
+- Uses AND, OR, NOT, IMPLIES.
+- Assigns and evaluates TRUE/FALSE values .
+    * this is used to give `logical and reasoning answer .`
+    * it have `definitive truth value`(either be truth or false value)
+    * cannot represent the relation between the objects.
 
 #### examples-;
 - ![examples of proposition](assets/examples_proposition.png){width=80}
@@ -147,6 +174,7 @@ Easy way to remember:
 
 ---
 ## SEMANTICS-;
+
 ## INFERENCES-;  
 
 ```java
@@ -158,6 +186,7 @@ Apply Logical Rules
 ↓
 new Conclusion
 ```
+
 ### TYPES OF INFERENCES-;
 
 #### 1) DEDUCTIVE INFERENCE-;
@@ -299,13 +328,36 @@ new Conclusion
     - Step 3 -> Check whether the rule's conditions are true.
     - Step 4 -> If not, treat those conditions as new goals.
     - Step 5 -> Continue until all required facts are found or the goal cannot be proved
-## Difference Between Forward Chaining and Backward Chaining
 
-| Basis | Forward Chaining | Backward Chaining |
-| --- | --- | --- |
-| 1. Approach | Data-driven approach | Goal-driven approach |
-| 2. Starting Point | Starts with known facts | Starts with a goal |
-| 3. Direction | Facts → Conclusion | Goal → Required Facts |
-| 4. Working | Applies rules to generate new facts | Finds rules that can prove the goal |
-| 5. Efficiency | Useful when multiple conclusions are possible | Useful when a specific goal is given |
-| 6. Applications | Monitoring systems, production systems | Prolog, theorem proving, question answering |
+---
+## RESOLUTION-;
+
+- doing the inference of the facts 
+- Take logical clause as an input
+- proves whether the conclusions is true or not 
+
+### WORKING -;
+
+- Convert all statements into Conjunctive Normal Form (CNF).
+- Negate the query (goal).
+- Add the negated query to the knowledge base.
+- Apply the resolution rule repeatedly.
+    * If an empty clause (□) is obtained, the original query is proved true
+    * If not an empty clause , then Conclusion not entailed by the facts
+
+### examples-;
+
+- [checkout empty clause example](https://chatgpt.com/s/t_6b1d5d658ed8819197c1520c45b4b38a)
+- [checkout not empty clause example](https://chatgpt.com/s/t_6b1d5d8814d08191abea39c5ac7ff933)
+
+### application-;
+1) Quesitons Answering System
+2) Theorum proving
+
+# ONTOLGOICAL REPRESENTATION-; 
+
+### ONE SHOT DIAGRAMS -;
+
+# SEMENATIC -: is like a tree on store in form on nodes and parents (is-A, HAVE,has-a) 
+
+# FRAMES-: is lika database networks (slot and values)

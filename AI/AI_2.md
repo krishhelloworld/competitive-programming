@@ -9,7 +9,7 @@
 5) - time and space complexity
 6) - algorithm example
 
-![typical ai problem and there sol approach](assets/problem_sol.png){width=80}
+-  ![typical ai problem and there sol approach](assets/problem_sol.png){width=80}
 - remove the shortest term in maze exploration it is wrong .
 
 ### BFS-;(5)
