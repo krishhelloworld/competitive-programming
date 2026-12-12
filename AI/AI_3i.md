@@ -225,7 +225,7 @@ new Conclusion
                          └────────────┬─────────────┘
                                       ▼
                            The cycle repeats as
-                           new percepts arrive
+                           new percepts arrive(Feedback)
 ```
 ### Working process-; (above)
 ### Operation Process-; (Tell ,ask)
@@ -283,14 +283,23 @@ new Conclusion
 
 
 ## BACKWARAD CHAINING-;
+## Difference Between Forward Chaining and Backward Chaining
+
+| Basis | Forward Chaining | Backward Chaining |
+| --- | --- | --- |
+| 1. Approach | Data-driven approach | Goal-driven approach |
+| 2. Starting Point | Starts with known facts | Starts with a goal |
+| 3. Direction | Facts → Conclusion | Goal → Required Facts |
+| 4. Working | Applies rules to generate new facts | Finds rules that can prove the goal |
+| 5. Efficiency | Useful when multiple conclusions are possible | Useful when a specific goal is given |
+| 6. Applications | Monitoring systems, production systems | Prolog, theorem proving, question answering |
 - Working Process
     - Step 1 -> Start with the goal.
     - Step 2 -> Find a rule that can produce the goal.
     - Step 3 -> Check whether the rule's conditions are true.
     - Step 4 -> If not, treat those conditions as new goals.
     - Step 5 -> Continue until all required facts are found or the goal cannot be proved
-
-### Difference Between Forward Chaining and Backward Chaining
+## Difference Between Forward Chaining and Backward Chaining
 
 | Basis | Forward Chaining | Backward Chaining |
 | --- | --- | --- |

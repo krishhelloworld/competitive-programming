@@ -1,9 +1,11 @@
-# AI -;
+# AI
+- Advnatages and Disadvantages i have not done prepare by your own .
+
 
 ## Definition -;
 
 >`HUMANIZATION`-;
--> creating machine that can ***learn,act ,think*** and work like human(Better
+-> creating machine/program that can ***learn,act ,think*** and work like human(Better
 decesion making)
 
 -> perform tasks like ***understanding language, thinking,problem solving strategies ,perception ,human reasoning,learning*** (calculate the future paths)
@@ -14,6 +16,7 @@ decesion making)
 >`EXAMPLES`-;
 -> speech ,pattern Recoginition,solving,etc
 
+### [**`How ai agent works`**](AI_3i.md#L198)
 ``````
 PERCEPTION
 -calculate the environment changes
@@ -41,6 +44,12 @@ Reinforcement Learn->Learning actions through rewards and penalties
 
 Deep-Reinforcement ->Learning complex actions using neural networks
 ``````
+
+### :FIX:Role Of Ai Agents-; 
+1) Highly optimized (memory complexity should be high)
+2) High Performance (faster output)
+3) Rational Result (no baiseness in result)
+
 ### PERCEPTRON-;
 
 - Perception involves two things:
@@ -81,7 +90,87 @@ Deep-Reinforcement ->Learning complex actions using neural networks
 -  Speech Recognition -> need pattern and databse to answer each qeutsion 
 -  Sentiment Analys----> twitter(negativity) ,insta alogrithm
 -  Machine Translation -> google translator ,
-   
+
+## TYPES OF AGENTS-;
+
+### Simple Reflex Agents-;
+
+- Works like if 0else statements .
+- Dont have past history
+
+#### Working  -;
+
+```java
+┌────────────────────────────── AGENT ──────────────────────────────┐
+│                                                                   │
+│                         SENSORS                                   │
+│                            ↓                                      │
+│              ┌─────────────────────────────┐                      │
+│              │ WHAT THE WORLD IS LIKE NOW  │                      │
+│              │                             │                      │
+│              │ Receives current percepts   │                      │
+│              │ from the environment.       │                      │
+│              │ Does not use past           │                      │
+│              │ observations or experiences.│                      │
+│              └──────────────┬──────────────┘                      │
+│                             ↓                                     │
+│  ┌────────────────────┐  ┌─────────────────────────────┐           │
+│  │ CONDITION–ACTION   │→ │ WHAT ACTION SHOULD I DO NOW?│           │
+│  │ RULES              │  │                             │           │
+│  │                    │  │ Matches the current percept │           │
+│  │ Predefined IF–THEN │  │ with predefined rules and   │           │
+│  │ rules to select    │  │ selects the appropriate     │           │
+│  │ an action.         │  │ action.                     │           │
+│  └────────────────────┘  └──────────────┬──────────────┘           │
+│                                         ↓                          │
+│                                    ACTUATORS                       │
+│                                         │                          │
+└─────────────────────────────────────────┼──────────────────────────┘
+                                          │ Actions
+                                          ↓
+                 ┌─────────────────────────────────────┐
+                 │            ENVIRONMENT              │
+                 │                                     │
+                 │ Receives actions performed by the  │
+                 │ agent and changes accordingly.     │
+                 │                                     │
+                 │ Provides new percepts through      │
+                 │ sensors. The process repeats      │
+                 │ continuously.                      │
+                 └──────────────────┬──────────────────┘
+                                    │
+                                    └──── Percepts ────→ SENSORS
+```
+#### Examples-;
+
+---
+### Simple Reflex Agents-;
+
+#### Working  -;
+
+#### Examples-;
+---
+
+### Simple Reflex Agents-;
+
+#### Working  -;
+
+#### Examples-;
+---
+
+### Simple Reflex Agents-;
+
+#### Working  -;
+
+#### Examples-;
+---
+
+### Simple Reflex Agents-;
+
+#### Working  -;
+
+#### Examples-;
+
 ## learning Agent-;
 - performance element -> caluculat the confidence score of the model
 - critic -> take the feed back 
@@ -105,21 +194,14 @@ Deep-Reinforcement ->Learning complex actions using neural networks
 <!-- 3) Constraints(traffic,roads are open/closed) --> EACH Path cost
 <!-- 4) Optimal Path(Least time and comfort routes) -->
 
-![typical ai problem and there sol approach](assets/problem_sol.png){width=80}
+- ![typical ai problem and there sol approach](assets/problem_sol.png){width=80}
 
 ---
+
+
 # PYQ-;
 - ![question pattern 1](assets/pyq_AI1.png){width=80}
 -  ![quetsion pattern 2](assets/question%20_practise_2.png){width=80}
-
-
-
-
-
-
-
-
-
 
 
 
